@@ -1,4 +1,6 @@
 import { PickerOptions } from './types';
+export declare function loadGoogleApis(): Promise<void>;
+export declare function getAccessToken(clientId: string): Promise<string>;
 /**
  * Opens the Google Drive Picker to select files.
  * @param options Configuration for the picker.

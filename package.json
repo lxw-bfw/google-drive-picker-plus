@@ -1,6 +1,6 @@
 {
   "name": "google-drive-picker-plus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A modern, zero-dependency, TypeScript-friendly wrapper for Google Drive Picker API and OAuth2, enabling cross-platform file selection.",
   "main": "dist/index.cjs.js",
   "module": "dist/index.esm.js",
