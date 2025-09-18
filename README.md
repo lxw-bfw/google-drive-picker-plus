@@ -5,7 +5,11 @@
 
 [中文文档](./README.zh-CN.md)
 
-A modern, zero-dependency, TypeScript-friendly wrapper for the Google Drive Picker API and OAuth2, enabling seamless, cross-platform file selection from Google Drive.
+A modern, zero-dependency, typescript-supported **Google Drive Picker API and OAuth2 encapsulation library ** helps you quickly and seamlessly integrate Google Drive file selection functionality in the front end of web applications.
+
+## 💌简单演示
+
+<img src="https://ik.imagekit.io/lxwgemmke/chatai-images/PixPin_2025-09-18_18-04-21.gif?updatedAt=1758190083538&tr=n-ik_ml_thumbnail" alt="demo-gif" style="zoom:150%;" />
 
 ## ✨ Features
 
