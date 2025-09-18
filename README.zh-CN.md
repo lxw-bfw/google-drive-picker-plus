@@ -5,8 +5,13 @@
 
 [English](./README.md)
 
-一个现代化、零依赖、支持 TypeScript 的 **Google Drive Picker API 和 OAuth2 封装库**，帮助你在跨平台应用中无缝集成 Google Drive 文件选择功能。
+
+一个现代化、零依赖、支持 TypeScript 的 **Google Drive Picker API 和 OAuth2 封装库**，帮助你在web应用前端中快速无缝集成 Google Drive 文件选择功能。
 ****
+## 💌简单演示
+
+<img src="https://ik.imagekit.io/lxwgemmke/chatai-images/PixPin_2025-09-18_18-04-21.gif?updatedAt=1758190083538&tr=n-ik_ml_thumbnail" alt="demo-gif" style="zoom:150%;" />
+
 ## ✨ 功能特性
 
 - **现代 & 简单：** **只需一个异步函数即可完成整个流程**。
